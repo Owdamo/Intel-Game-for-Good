@@ -1,0 +1,4 @@
+openvino
+fastapi
+uvicorn[standard]
+numpy
